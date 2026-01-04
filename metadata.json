@@ -1,0 +1,5 @@
+{
+  "name": "BIM Maturity Assessor",
+  "description": "AI-powered assessment tool for BIM compliance (ISO 19650), Maturity Levels (2/3), and Digital Twin readiness with actionable roadmaps.",
+  "requestFramePermissions": []
+}
